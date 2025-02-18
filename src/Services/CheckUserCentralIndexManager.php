@@ -5,7 +5,6 @@ declare( strict_types=1 );
 namespace MediaWiki\Extension\CheckUser\Services;
 
 use Fandom\Includes\Util\LoggerContextBuilder;
-use Fandom\Migration\Migration\MigrationService;
 use MediaWiki\Config\ServiceOptions;
 use MediaWiki\Extension\CheckUser\CheckUserQueryInterface;
 use MediaWiki\Extension\CheckUser\Jobs\UpdateUserCentralIndexJob;
@@ -250,7 +249,7 @@ class CheckUserCentralIndexManager implements CheckUserQueryInterface {
 
 		// Fandom-start: PLATFORM-10573 - run UpdateUserCentralIndexJob synchronously when migrating a wiki.
 		// TODO: This change should be reverted once we are done with mw139 -> mw143 migration
-		if ( MigrationService::isRunningInMigrationDaemon() ) {
+		if ( defined( 'RUN_MAINTENANCE_IF_MAIN' ) && isset( $_ENV['RUNNING_FROM_MIGRATOR_DAEMON'] ) ) {
 			try {
 				$services = MediaWikiServices::getInstance();
 				$job = new UpdateUserCentralIndexJob(
