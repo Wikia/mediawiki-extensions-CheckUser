@@ -4,6 +4,10 @@
 			"IJzeren Jan"
 		]
 	},
-	"prefs-checkuser-tempaccount": "Razkrytje IP-adresov vrěmennyh kont",
+	"checkuser-ip-contributions": "Iskanje vklada od IP-adresa",
+	"checkuser-ip-contributions-search-form-wrapper": "Iskanje vklada od IP-adresa",
+	"checkuser-global-contributions": "Iskanje globalnogo vklada",
+	"checkuser-global-contributions-search-form-wrapper": "Iskati globalny vklad",
+	"prefs-checkuser-tempaccount": "Razkrytje IP-adresov začasnyh kont",
 	"checkuser-tempaccount-enable-preference": "Vključiti razkryvanje IP-adresov vrěmennyh konto"
 }

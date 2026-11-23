@@ -15,7 +15,8 @@
 			"Saederup92",
 			"Sarrus",
 			"Steenth",
-			"Msz2001"
+			"Msz2001",
+			"Neriah"
 		]
 	},
 	"checkuser-summary": "Dette værktøj scanner de seneste ændringer for at finde de IP-adresser, der bruges af en bruger eller vise redigerings-/brugerdataene for en IP-adresse.\nBrugere og redigeringer af en klient-IP-adresse kan hentes via XFF-headers ved at tilføje IP-adressen med \" /xff\". IPv4 (CIDR $1 -32) og IPv6 (CIDR $2 -128) understøttes.\nDer vil ikke blive returneret mere end $3 redigeringer af ydeevneårsager.\nBrug dette i overensstemmelse med retningslinjerne.",
@@ -53,6 +54,7 @@
 	"checkuser-clienthints-name-platform-version": "Platformversion",
 	"checkuser-clienthints-value-yes": "Ja",
 	"checkuser-clienthints-value-no": "Nej",
+	"checkuser-clienthints-list-item": "$1: $2",
 	"checkuser-reason": "Begrundelse:",
 	"checkuser-reason-api": "API: $1",
 	"checkuser-showlog": "Gå til tjekbrugerlog",
@@ -75,7 +77,7 @@
 	"checkuser-cidr-tool-links-checkuserlog": "Tidligere kontrol af dette interval",
 	"checkuser-cidr-tool-links-prefix": "Værktøj for dette interval:",
 	"checkuser-range-outside-limit": "Intervallet $1 er uden for de tilladte grænser.",
-	"checkuser-empty": "Loggen indeholder ingen poster.",
+	"checkuser-empty": "Loggen indeholder ingen elementer.",
 	"checkuser-nomatch": "Ingen matchende resultater blev fundet.",
 	"checkuser-nomatch-edits": "Ingen matchende resultater blev fundet.\nSeneste redigering var $1 $2.",
 	"checkuser-check": "Tjek",
@@ -93,7 +95,7 @@
 	"checkuser-torexitnode": "Tor exit node",
 	"checkuser-wasblocked": "Tidligere blokeret",
 	"checkuser-localonly": "Ikke slået sammen",
-	"checkuser-massblock": "Bloker valgte brugere",
+	"checkuser-massblock": "Blokér valgte brugere",
 	"checkuser-massblock-text-multi-lock-only": "Du har ikke de nødvendige rettigheder til at blokere brugere på denne wiki. Du kan stadig låse de valgte konti ved at bruge linket/linkene nedenfor.",
 	"checkuser-massblock-text": "Brug afkrydsningsfelterne i resultaterne ovenfor til at vælge konti og IP'er, du ønsker at blokere. Så kan du bruge knapperne nedenfor, som åbner {{#special:InvestigateBlock}}-formularen med målinputtet udfyldt.",
 	"checkuser-massblock-commit-accounts": "Bloker de valgte konti",
@@ -113,6 +115,7 @@
 	"checkuser-log-search-reason-help": "Filtrer for logposter, der har denne årsag.",
 	"checkuser-ipeditcount": "~$1 fra alle brugere",
 	"checkuser-ipeditcount-64": "~$1 fra alle brugere på denne /64",
+	"checkuser-time-range": "$1 -- $2",
 	"checkuser-showmain": "Gå til {{#special:CheckUser}}",
 	"checkuser-show-investigate": "Gå til {{#special:Investigate}}",
 	"checkuser-log-entry-userips": "$3, $1 hentet IP-adresser for $2",
