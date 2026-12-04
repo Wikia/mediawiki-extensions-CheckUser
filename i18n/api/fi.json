@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Samoasambia",
+			"Wikipeedikko"
+		]
+	},
+	"apierror-checkuser-nosuchuser": "Tämän nimistä käyttäjää ei ole",
+	"checkuser-api-useragent-clienthints-revision-user-mismatch": "Käyttäjä $1 ei ole version $2 tekijä"
+}
