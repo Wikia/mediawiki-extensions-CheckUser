@@ -4,15 +4,19 @@ declare( strict_types=1 );
 
 namespace MediaWiki\Extension\CheckUser\Services;
 
+// Fandom - start
 use Fandom\Includes\Util\LoggerContextBuilder;
+// Fandom - end
 use MediaWiki\Config\ServiceOptions;
 use MediaWiki\Extension\CheckUser\CheckUserQueryInterface;
 use MediaWiki\Extension\CheckUser\Jobs\UpdateUserCentralIndexJob;
 use MediaWiki\JobQueue\Job;
 use MediaWiki\JobQueue\JobQueueGroup;
 use MediaWiki\JobQueue\JobSpecification;
+// Fandom - start
 use MediaWiki\Logger\LoggerFactory;
 use MediaWiki\MediaWikiServices;
+// Fandom - end
 use MediaWiki\User\CentralId\CentralIdLookup;
 use MediaWiki\User\TempUser\TempUserConfig;
 use MediaWiki\User\UserFactory;
@@ -247,7 +251,7 @@ class CheckUserCentralIndexManager implements CheckUserQueryInterface {
 		// newest timestamp will be processed out of a bunch of duplicate jobs.
 		$jobParams['rootJobTimestamp'] = $timestamp;
 
-		// Fandom-start: PLATFORM-10573 - run UpdateUserCentralIndexJob synchronously when migrating a wiki.
+		// Fandom - start: PLATFORM-10573 run UpdateUserCentralIndexJob synchronously when migrating a wiki.
 		// TODO: This change should be reverted once we are done with mw139 -> mw143 migration
 		if ( defined( 'RUN_MAINTENANCE_IF_MAIN' ) && isset( $_ENV['RUNNING_FROM_MIGRATOR_DAEMON'] ) ) {
 			try {
@@ -269,7 +273,7 @@ class CheckUserCentralIndexManager implements CheckUserQueryInterface {
 		} else {
 			$this->jobQueueGroup->push(new JobSpecification(UpdateUserCentralIndexJob::TYPE, $jobParams));
 		}
-		// Fandom-end
+		// Fandom - end
 	}
 
 	/**
